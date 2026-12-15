@@ -1,0 +1,6 @@
+{
+  "name": "역 마인드맵",
+  "description": "머릿속 흩어진 단어와 스무고개 질문을 통해 아이디어를 가장자리에서 중심 한 문장으로 수렴·정리하는 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
